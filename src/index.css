@@ -10,8 +10,7 @@
   animation: identifier1 0.25s  0s infinite; 
   animation: identifier2 0.25s  0s infinite;
   animation: identifier3 0.25s  0s infinite; 
-  background-image: url("https://thumbs.dreamstime.com/b/cute-train-cartoon-character-vector-illustration-241072384.jpg");
-  background-size: contain;
+  
   background-position: 0 0;
   background-repeat: repeat-x;
   
@@ -55,7 +54,12 @@ code {
     background-color: rgb(206, 17, 216);
   }
 } 
- 
+ */
+ body{
+  /* background-color: antiquewhite; */
+  background-image: url("https://thumbs.dreamstime.com/b/cute-train-cartoon-character-vector-illustration-241072384.jpg");
+  background-size: contain;
+ }
 .container {
   display: flex;
   flex-direction: column;
@@ -112,8 +116,8 @@ code {
   padding: 10px;
   border-radius: 5px;
   margin: 5px;
-}
-h2{
+} 
+ h2{
   margin-top: 15px;
   text-align: center;
   font-size: 50px;
@@ -121,8 +125,9 @@ h2{
   transition: transform 0.3s ease;
 }
 h2:hover {
-  transform: scale(5);
-}
+  transform: scale(3);
+} 
+  
 .admin-container {
   display: flex;
   flex-direction: column;
@@ -145,7 +150,7 @@ h2:hover {
   padding: 10px;
   border-radius: 5px;
   margin: 5px;
-}*/
+}
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background: #f2f4f8;
@@ -154,14 +159,16 @@ body {
 }
 
 nav {
-  background-color: #1976d2;
-  color: white;
+  background-color: #d7f516;
+  color: rgb(14, 1, 1);
   padding: 10px 20px;
   font-size: 18px;
+  text-align: center;
 }
 
 nav a {
-  color: white;
+  color: rgb(15, 2, 2);
+  font-weight: bold;
   text-decoration: none;
   margin-right: 20px;
 }
@@ -171,7 +178,7 @@ nav a:hover {
 }
 
 .container {
-  background: white;
+  background: rgb(82, 237, 100);
   margin: 40px auto;
   padding: 30px;
   width: 90%;
@@ -197,7 +204,7 @@ nav a:hover {
 }
 
 .container button {
-  background-color: #1976d2;
+  background-color: #041321;
   color: white;
   padding: 10px 16px;
   border: none;
@@ -208,6 +215,7 @@ nav a:hover {
 
 .container button:hover {
   background-color: #135ba1;
+  transform: scale(2);
 }
 
 .admin-dashboard {
@@ -219,16 +227,23 @@ nav a:hover {
 .admin-dashboard h2 {
   color: #333;
   margin-bottom: 20px;
+  
+}
+.admin-dashboard h2:hover{
+  transform: scale(3);
 }
 
 .admin-dashboard div {
-  background: white;
+  background: rgb(144, 244, 62);
   border-radius: 8px;
   box-shadow: 0 0 8px rgba(0,0,0,0.05);
+  font-weight: bold;
+  padding: 15px;
+  font-size:20px;
 }
 
 .admin-dashboard button {
-  background-color: #4caf50;
+  background-color: #273127;
   color: white;
   padding: 8px 12px;
   border: none;
@@ -239,6 +254,7 @@ nav a:hover {
 
 .admin-dashboard button:hover {
   background-color: #388e3c;
+  transform: scale(1);
 }
 .admin-dashboard input {
   width: calc(100% - 24px);
