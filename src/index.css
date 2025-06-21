@@ -5,9 +5,144 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  /* background-color: chartreuse;*/
+  /* animation:moveBg 30s linear infinite;
+  animation: identifier1 0.25s  0s infinite; */
+ /* animation: identifier2 0.25s  0s infinite;
+  animation: identifier3 0.25s  0s infinite; */
+  background-image: url("https://thumbs.dreamstime.com/b/cute-train-cartoon-character-vector-illustration-241072384.jpg");
+  background-size: contain;
+  background-position: 0 0;
+  background-repeat: repeat-x;
+  
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+/* @keyframes identifier1 {
+
+  from{
+    background-color: chartreuse;
+  }  
+  to{
+    background-color: brown;
+  }
+}
+@keyframes identifier1 {
+  from{
+      
+    
+  }  
+  to{
+    
+  }
+}
+@keyframes identifier2 {
+  from{
+    background-color: chartreuse;
+  }  
+  to{
+    background-color: rgb(15, 27, 204);
+  }
+}
+@keyframes identifier3 {
+  from{
+    background-color: chartreuse;
+  }  
+  to{
+    background-color: rgb(206, 17, 216);
+  }
+} */
+ 
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+
+}
+.container option{
+  font-size: 20px;
+  color: #61dafb;
+  background-color: #282c34;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 5px;
+}
+.container select {
+  font-size: 20px;
+  color: #61dafb;
+  background-color: #282c34;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 5px;
+}
+.container button {
+  font-size: 20px;
+  color: #61dafb;
+  background-color: #282c34;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 5px;
+  cursor: pointer;
+}
+.container button:hover {
+  background-color: #61dafb;
+  color: #282c34;
+}
+.container input {
+  width: 300px;
+  height: 40px;
+  font-size: 20px;
+  color: #61dafb;
+  background-color: #282c34;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 5px;
+}
+.container textarea {
+  width: 300px;
+  height: 100px;
+  font-size: 20px;
+  color: #61dafb;
+  background-color: #282c34;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 5px;
+}
+h2{
+  margin-top: 15px;
+  text-align: center;
+  font-size: 50px;
+  color: #121117;
+  transition: transform 0.3s ease;
+}
+h2:hover {
+  transform: scale(5);
+}
+.admin-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: aliceblue;
+}
+.admin-container h2 {
+  color: #121117;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+.admin-container input {
+  width: 300px;
+  height: 40px;
+  font-size: 20px;
+  color: #121117;
+  background-color: #f0f0f0;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 5px;
 }
