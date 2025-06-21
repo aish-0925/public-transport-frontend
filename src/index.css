@@ -1,15 +1,15 @@
-body {
+/*body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  /* background-color: chartreuse;*/
-  /* animation:moveBg 30s linear infinite;
-  animation: identifier1 0.25s  0s infinite; */
- /* animation: identifier2 0.25s  0s infinite;
-  animation: identifier3 0.25s  0s infinite; */
+   background-color: chartreuse;
+   animation:moveBg 30s linear infinite;
+  animation: identifier1 0.25s  0s infinite; 
+  animation: identifier2 0.25s  0s infinite;
+  animation: identifier3 0.25s  0s infinite; 
   background-image: url("https://thumbs.dreamstime.com/b/cute-train-cartoon-character-vector-illustration-241072384.jpg");
   background-size: contain;
   background-position: 0 0;
@@ -54,7 +54,7 @@ code {
   to{
     background-color: rgb(206, 17, 216);
   }
-} */
+} 
  
 .container {
   display: flex;
@@ -145,4 +145,128 @@ h2:hover {
   padding: 10px;
   border-radius: 5px;
   margin: 5px;
+}*/
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f2f4f8;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: #1976d2;
+  color: white;
+  padding: 10px 20px;
+  font-size: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  background: white;
+  margin: 40px auto;
+  padding: 30px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.container select,
+.container input,
+.container textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.container button {
+  background-color: #1976d2;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.container button:hover {
+  background-color: #135ba1;
+}
+
+.admin-dashboard {
+  padding: 30px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.admin-dashboard h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.admin-dashboard div {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.05);
+}
+
+.admin-dashboard button {
+  background-color: #4caf50;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.admin-dashboard button:hover {
+  background-color: #388e3c;
+}
+.admin-dashboard input {
+  width: calc(100% - 24px);
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.admin-dashboard textarea {
+  width: calc(100% - 24px);
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.admin-dashboard select {
+  width: calc(100% - 24px);
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.admin-dashboard option {
+  padding: 10px;
+  font-size: 16px;
+}
+.admin-dashboard .admin-actions {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px;
 }
